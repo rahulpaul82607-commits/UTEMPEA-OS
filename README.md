@@ -9,15 +9,15 @@ Generic medical LLMs and RAG pipelines routinely hallucinate DOIs, cite retracte
 UTEMPEA provides an independent, zero-LLM deterministic verification layer that queries primary biomedical registries directly in real time, flags retractions and integrity caveats, returns an explicit "unavailable" status when upstream registries fail (never guessing), and signs every verdict with a canonical SHA-256 provenance receipt.
 What Is Live Today vs. Roadmap (Transparent Status)
 Module Status Capabilities
-B2B Citation, Retraction & Hallucination REST API 🟢 Live Now 
+B2B Citation, Retraction & Hallucination REST API 🟢 Live Now.
 Live GET/POST /api/citation-check querying CrossRef REST API, PubMed (NCBI E-Utilities), and OpenAlex for DOIs, PMIDs, PubMed URLs, and full paper titles. Detects retractions, Expressions of Concern, hallucinated/non-existent IDs, preprints, and preclinical caveats with SHA-256 receipts.
-Zero-PHI Client-Side PDF & Batch AI Scanner 🟢 Live Now 
+Zero-PHI Client-Side PDF & Batch AI Scanner 🟢 Live Now.
 Browser-local PDF parsing (PDF.js), hyperlink extraction, and automatic local browser OCR (Tesseract.js) for scanned/image PDFs—zero files or PHI ever hit our servers. Audits up to 20 unique DOIs/PMIDs per scan, auto-detects NCTxxxxxxxx clinical trial IDs, and exports a Master SHA-256 HTML bibliography report.
-3-Layer Structured Claim Pre-Audit 🟢 Live Now 
+3-Layer Structured Claim Pre-Audit 🟢 Live Now.
 Foundational structural screening for unpublished manuscripts, clinical protocol summaries, and non-diagnostic patient notes (Researcher, Doctor, and Patient layers).
-ClinicalTrials.gov Primary Outcome Endpoint-Change Audit (NCT) 🟡 In Active Build (Milestone 1) 
+ClinicalTrials.gov Primary Outcome Endpoint-Change Audit (NCT) 🟡 In Active Build (Milestone 1).
 Standalone deterministic Python module comparing ClinicalTrials.gov API v2 current records against dated Record History v1 snapshots across a 10-trial Phase 3 validation benchmark (added, removed, materially changed, and unchanged controls + "unavailable" edge-case handling).
-3+1 Human Specialist Sign-Off & Enterprise Bulk/MCP APIs ⚪ Pilot / Roadmap 
+3+1 Human Specialist Sign-Off & Enterprise Bulk/MCP APIs ⚪ Pilot / Roadmap.
 Async <72h vetted specialist review webhooks (Stage 1), batch REST / MCP server wrappers for AI agent loops, and institutional hospital/biopharma integrations.
 Quickstart: Live B2B REST API (/api/citation-check)
 Endpoint
